@@ -856,5 +856,9 @@
       ],
       "conclusion": "En conclusion, Collageneer démontre un fort potentiel clinique pour les soins post-procédure au Chili, comme en témoignent les scores élevés en douceur sensorielle et en efficacité perçue. Cependant, le NPS négatif et la faible confiance réglementaire mettent en évidence des défis structurels dans la pénétration du marché. Le succès dépend de la résolution de la sensibilité au prix par la communication de valeur, du renforcement des preuves cliniques locales et de la simplification des voies de conformité. En tirant parti des partenariats B2B avec les cliniques esthétiques et en se concentrant sur la demande saisonnière hivernale, RIMAN peut transformer ces obstacles initiaux en opportunités de croissance durables dans le secteur dermatologique latino-américain."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
